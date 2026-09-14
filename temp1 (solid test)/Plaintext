@@ -1,0 +1,47 @@
+PipeFEM_Studio/
+│
+├── main.py                  # 启动程序
+├── requirements.txt         # 依赖包列表 
+│
+├── gui/                     # 【界面模块】(View & Controller) - 所有肉眼可见的东西
+│   ├── __init__.py
+│   ├── main_window.py       # 主窗口框架 (菜单栏、工具栏、布局组合)
+│   ├── widgets/             # 自定义UI组件
+│   │   ├── tree_dock.py     # 左侧的模型树 (几何->材料->网格->求解)
+│   │   ├── prop_panel.py    # 右侧的属性输入面板 (输入弹性模量、流速等)
+│   │   └── vtk_viewer.py    # 中央的3D渲染视口 (封装VTK，用于显示管道和结果)
+│   ├── dialogs/             # 弹窗
+│   │   └── mesh_dialog.py   # 网格划分设置弹窗 (设置Step Size等)
+│   └── threads/             # 多线程管理
+│       └── solver_thread.py # 独立的工作线程 (防止点击"求解"时界面卡死)
+│
+├── core/                    # 【求解器】 
+│   ├── __init__.py
+│   ├── geometry/            # 建模子模块
+│   │   ├── pipe_builder.py  # 负责根据坐标生成管道三维中心线和截面
+│   │   └── cad_io.py        # 负责导入导出标准3D文件 (STEP, IGES, STL)
+│   ├── meshing/             # 网格子模块
+│   │   ├── gmsh_engine.py   # 调用Gmsh进行1D/3D网格离散
+│   │   └── mesh_io.py       # 导入导出网格文件 (MSH, INP格式)
+│   └── solver/              # 求解器子模块 (替换原有的波动法代码)
+│       ├── __init__.py
+│       ├── fsi_manager.py     # 调度中心：使用 subprocess 并发启动流/固计算
+│       ├── mesh_adapter.py    # 转换器：将 Gmsh 网格无缝转入 FEniCSx (dolfinx)
+│       ├── solid_fenicsx.py   # 固体域：计算 Navier-Cauchy 弹性力学弱形式
+│       ├── fluid_fenicsx.py   # 流体域：计算 Navier-Stokes 与 ALE 网格变形
+│       └── precice_config.xml # preCICE 耦合配置文件 (定义数据交换接口)
+│
+├── data/                    # 【数据结构】 - 内存中流转的数据
+│   ├── __init__.py
+│   ├── project_state.py     # 管理当前工程的所有状态 (当前有哪些节点、哪些材料)
+│   └── result_data.py       # 存储求解器计算出的位移、频率、振型数据
+│
+├── post_process/            # 【后处理模块】
+│   ├── __init__.py
+│   ├── plotter_2d.py        # 基于Matplotlib绘制频响曲线 (对标你代码里的plot函数)
+│   ├── mode_animator.py     # 结合VTK生成三维振型动画数据
+│   └── report_gen.py        # 导出CSV数据或计算报告
+│
+└── resources/               # 【静态资源】
+    ├── icons/               # 软件图标 (如保存、求解按钮的图片)
+    └── styles/              # QSS样式表 (决定软件是深色模式还是浅色模式)
