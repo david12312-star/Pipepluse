@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "name": "03 压缩空气总管 · 三通封闭支路",
+  "material": {
+    "density": 7850,
+    "young_modulus": 200000000000.0,
+    "poisson_ratio": 0.3
+  },
+  "section": {
+    "outer_diameter": 0.0889,
+    "thickness": 0.00549,
+    "shear_factor": "auto",
+    "insulation_thickness": 0.0,
+    "insulation_density": 0.0
+  },
+  "fluid_density": 8.339302,
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        2.6,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 4,
+      "xyz": [
+        2.3,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 5,
+      "xyz": [
+        2.3,
+        0.4,
+        0.0
+      ]
+    },
+    {
+      "id": 6,
+      "xyz": [
+        5.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 7,
+      "xyz": [
+        2.3,
+        1.7999999999999998,
+        0.0
+      ]
+    }
+  ],
+  "components": [
+    {
+      "mesh_size": 0.06,
+      "type": "pipe",
+      "start": 1,
+      "end": 2,
+      "id": 1
+    },
+    {
+      "branch_section": {
+        "outer_diameter": 0.0603,
+        "thickness": 0.00391
+      },
+      "mesh_size": 0.05,
+      "type": "tee",
+      "start": 2,
+      "end": 3,
+      "center": 4,
+      "branch": 5,
+      "id": 2
+    },
+    {
+      "mesh_size": 0.06,
+      "type": "pipe",
+      "start": 3,
+      "end": 6,
+      "id": 3
+    },
+    {
+      "mesh_size": 0.06,
+      "section": {
+        "outer_diameter": 0.0603,
+        "thickness": 0.00391
+      },
+      "type": "pipe",
+      "start": 5,
+      "end": 7,
+      "id": 4
+    }
+  ],
+  "supports": [
+    {
+      "node": 1,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz",
+        "rx",
+        "ry",
+        "rz"
+      ],
+      "springs": {}
+    },
+    {
+      "node": 6,
+      "fixed": [],
+      "springs": {
+        "uy": 3000000.0,
+        "uz": 3000000.0
+      }
+    },
+    {
+      "node": 4,
+      "fixed": [],
+      "springs": {
+        "uz": 3000000.0
+      }
+    }
+  ],
+  "masses": [],
+  "analysis": {
+    "modes": 12,
+    "method": "auto"
+  },
+  "material_selections": {
+    "solid": {
+      "id": "carbon_steel",
+      "kind": "solid",
+      "name": "碳钢（通用管材）",
+      "category": "钢与铸铁",
+      "aliases": [
+        "carbon steel",
+        "碳素钢",
+        "20钢",
+        "Q235",
+        "Q245R",
+        "A106",
+        "A53",
+        "API 5L"
+      ],
+      "properties": {
+        "density": 7850,
+        "young_modulus": 200000000000.0,
+        "poisson_ratio": 0.3
+      },
+      "temperature_c": 20.0,
+      "pressure_pa": null,
+      "phase": "固体",
+      "source": {
+        "title": "OpenPulse 默认碳钢库",
+        "url": "https://github.com/open-pulse/OpenPulse/blob/737e2502a15e87f2cabd7ae50f62df718d1229a7/pulse/libraries/default_libraries.py",
+        "basis": "rho, E, nu from upstream generic Carbon_steel"
+      },
+      "notes": "牌号关键词仅用于检索通用类别，具体牌号参数应按材质单修改。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+    },
+    "fluid": {
+      "id": "air_7bar",
+      "kind": "fluid",
+      "name": "压缩干空气（20 °C / 0.7 MPa）",
+      "category": "工业气体",
+      "aliases": [
+        "air",
+        "压缩空气"
+      ],
+      "properties": {
+        "density": 8.339302,
+        "speed_of_sound": 343.980849
+      },
+      "temperature_c": 20,
+      "pressure_pa": 700000,
+      "phase": "气体",
+      "source": {
+        "title": "CoolProp 7.2.0 · Air",
+        "url": "https://coolprop.org/fluid_properties/fluids/Air.html",
+        "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+      },
+      "notes": "固定参考工况，不会按工程温压自动换算。"
+    }
+  },
+  "acoustic": {
+    "speed_of_sound": 343.980849,
+    "boundaries": [
+      {
+        "node": 1,
+        "type": "volume_velocity",
+        "real": 0.001,
+        "imag": 0
+      },
+      {
+        "node": 6,
+        "type": "matched"
+      },
+      {
+        "node": 7,
+        "type": "closed"
+      }
+    ],
+    "analysis": {
+      "kind": "coupled",
+      "fmin": 5.0,
+      "fmax": 250.0,
+      "points": 151,
+      "wave_method": "fetm",
+      "wall_compliance": true,
+      "acoustic_loss_factor": 0.02,
+      "loss_factor": 0.03,
+      "rayleigh_alpha": 0.0,
+      "rayleigh_beta": 0.0,
+      "damping_scope": "elements",
+      "capped": true
+    }
+  }
+}

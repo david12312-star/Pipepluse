@@ -1,0 +1,6 @@
+include README.md NOTICE.md LICENSE *.cmd
+recursive-include docs *.md *.png
+recursive-include examples *.py *.json
+recursive-include tests *.py
+recursive-include tools *.py
+recursive-include simplepulse/data *.json

@@ -1,0 +1,23 @@
+{
+  "name": "3D water-filled pipe with spring support and end mass",
+  "material": {"young_modulus": 210000000000, "density": 7850, "poisson_ratio": 0.3},
+  "section": {"outer_diameter": 0.1143, "thickness": 0.006, "shear_factor": 0.5},
+  "fluid_density": 1000,
+  "nodes": [
+    {"id": 1, "xyz": [0, 0, 0]},
+    {"id": 2, "xyz": [3, 0, 0]},
+    {"id": 3, "xyz": [3, 2, 0]},
+    {"id": 4, "xyz": [3, 2, 1.5]}
+  ],
+  "pipes": [
+    {"start": 1, "end": 2, "divisions": 30},
+    {"start": 2, "end": 3, "divisions": 20},
+    {"start": 3, "end": 4, "divisions": 15}
+  ],
+  "supports": [
+    {"node": 1, "fixed": "all"},
+    {"node": 3, "springs": {"uz": 200000}}
+  ],
+  "masses": [{"node": 4, "ux": 15, "uy": 15, "uz": 15, "rx": 0.05, "ry": 0.05, "rz": 0.05}],
+  "analysis": {"modes": 12}
+}

@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "name": "Acoustic-driven supported bend",
+  "material": {
+    "young_modulus": 210000000000.0,
+    "density": 7850.0,
+    "poisson_ratio": 0.3
+  },
+  "section": {
+    "outer_diameter": 0.1143,
+    "thickness": 0.006,
+    "shear_factor": "auto",
+    "insulation_thickness": 0.0,
+    "insulation_density": 0.0
+  },
+  "fluid_density": 998.2,
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        1.0,
+        1.0,
+        0.0
+      ]
+    }
+  ],
+  "components": [
+    {
+      "divisions": 20,
+      "type": "pipe",
+      "start": 1,
+      "end": 2,
+      "id": 1
+    },
+    {
+      "divisions": 20,
+      "type": "pipe",
+      "start": 2,
+      "end": 3,
+      "id": 2
+    }
+  ],
+  "supports": [
+    {
+      "node": 1,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz",
+        "rx",
+        "ry",
+        "rz"
+      ],
+      "springs": {}
+    }
+  ],
+  "masses": [],
+  "analysis": {
+    "modes": 12,
+    "method": "auto"
+  },
+  "acoustic": {
+    "speed_of_sound": 1482.35,
+    "boundaries": [
+      {
+        "node": 1,
+        "type": "pressure",
+        "real": 1000,
+        "imag": 0
+      },
+      {
+        "node": 3,
+        "type": "matched"
+      }
+    ],
+    "analysis": {
+      "kind": "coupled",
+      "fmin": 5,
+      "fmax": 150,
+      "points": 101,
+      "loss_factor": 0.02,
+      "rayleigh_alpha": 0,
+      "rayleigh_beta": 0,
+      "capped": true
+    }
+  }
+}

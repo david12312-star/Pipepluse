@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "name": "声学扫频：三通流量激励与无反射出口",
+  "fluid_density": 1.2041,
+  "section": {
+    "outer_diameter": 0.1143,
+    "thickness": 0.006
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "xyz": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "components": [
+    {
+      "id": 1,
+      "type": "tee",
+      "start": 1,
+      "end": 2,
+      "center": 3,
+      "branch": 4,
+      "mesh_size": 0.025
+    }
+  ],
+  "supports": [],
+  "masses": [],
+  "analysis": {
+    "modes": 12,
+    "method": "auto"
+  },
+  "acoustic": {
+    "speed_of_sound": 343,
+    "boundaries": [
+      {
+        "node": 1,
+        "type": "volume_velocity",
+        "real": 0.001,
+        "imag": 0
+      },
+      {
+        "node": 2,
+        "type": "matched"
+      },
+      {
+        "node": 4,
+        "type": "matched"
+      }
+    ],
+    "analysis": {
+      "kind": "harmonic",
+      "fmin": 10,
+      "fmax": 500,
+      "points": 201
+    }
+  }
+}

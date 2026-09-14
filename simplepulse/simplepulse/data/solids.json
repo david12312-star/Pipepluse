@@ -1,0 +1,800 @@
+[
+  {
+    "id": "carbon_steel",
+    "kind": "solid",
+    "name": "碳钢（通用管材）",
+    "category": "钢与铸铁",
+    "aliases": [
+      "carbon steel",
+      "碳素钢",
+      "20钢",
+      "Q235",
+      "Q245R",
+      "A106",
+      "A53",
+      "API 5L"
+    ],
+    "properties": {
+      "density": 7850,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "OpenPulse 默认碳钢库",
+      "url": "https://github.com/open-pulse/OpenPulse/blob/737e2502a15e87f2cabd7ae50f62df718d1229a7/pulse/libraries/default_libraries.py",
+      "basis": "rho, E, nu from upstream generic Carbon_steel"
+    },
+    "notes": "牌号关键词仅用于检索通用类别，具体牌号参数应按材质单修改。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "low_alloy_steel",
+    "kind": "solid",
+    "name": "低合金钢（通用近似）",
+    "category": "钢与铸铁",
+    "aliases": [
+      "low alloy",
+      "Q355",
+      "Q345",
+      "16Mn",
+      "P11",
+      "P22",
+      "P91",
+      "15CrMo",
+      "12Cr1MoV"
+    ],
+    "properties": {
+      "density": 7850,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "OpenPulse 钢材基准 / 工程近似",
+      "url": "https://github.com/open-pulse/OpenPulse/blob/737e2502a15e87f2cabd7ae50f62df718d1229a7/pulse/libraries/default_libraries.py",
+      "basis": "Generic steel elastic constants reused as an explicit approximation"
+    },
+    "notes": "沿用通用钢的弹性常数，不声称覆盖各合金牌号的高温性能。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "cast_iron",
+    "kind": "solid",
+    "name": "灰铸铁（通用）",
+    "category": "钢与铸铁",
+    "aliases": [
+      "cast iron",
+      "HT200",
+      "HT250",
+      "灰口铸铁"
+    ],
+    "properties": {
+      "density": 7200,
+      "young_modulus": 110000000000.0,
+      "poisson_ratio": 0.28
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "OpenPulse 默认铸铁库",
+      "url": "https://github.com/open-pulse/OpenPulse/blob/737e2502a15e87f2cabd7ae50f62df718d1229a7/pulse/libraries/default_libraries.py",
+      "basis": "rho, E, nu from upstream Cast_iron"
+    },
+    "notes": "石墨形态和牌号会改变弹性模量。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "ductile_iron",
+    "kind": "solid",
+    "name": "球墨铸铁管（工程近似）",
+    "category": "钢与铸铁",
+    "aliases": [
+      "ductile iron",
+      "QT400",
+      "QT450",
+      "球铁"
+    ],
+    "properties": {
+      "density": 7100,
+      "young_modulus": 165474175036.03198,
+      "poisson_ratio": 0.28
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "DIPRA · Design of Ductile Iron Pipe on Supports",
+      "url": "https://dipra-calc.staging.humanitymedia.net/docs/design-of-ductile-iron-pipe-on-supports/",
+      "basis": "E=24e6 psi; density 7100 and nu=0.28 are explicit engineering assumptions"
+    },
+    "notes": "密度与泊松比为工程估计。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "ss304",
+    "kind": "solid",
+    "name": "不锈钢 304",
+    "category": "不锈钢与双相钢",
+    "aliases": [
+      "SUS304",
+      "AISI304",
+      "stainless",
+      "奥氏体"
+    ],
+    "properties": {
+      "density": 7900,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Outokumpu Core datasheet",
+      "url": "https://otke-cdn.outokumpu.com/-/media/files/products/core/outokumpu-core-range-datasheet.pdf",
+      "basis": "E and density: physical properties table; nu=0.30 engineering assumption"
+    },
+    "notes": "泊松比按常温奥氏体钢近似。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "ss304l",
+    "kind": "solid",
+    "name": "不锈钢 304L",
+    "category": "不锈钢与双相钢",
+    "aliases": [
+      "SUS304L",
+      "AISI304L",
+      "stainless",
+      "奥氏体"
+    ],
+    "properties": {
+      "density": 7900,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Outokumpu Core datasheet",
+      "url": "https://otke-cdn.outokumpu.com/-/media/files/products/core/outokumpu-core-range-datasheet.pdf",
+      "basis": "E and density: physical properties table; nu=0.30 engineering assumption"
+    },
+    "notes": "泊松比按常温奥氏体钢近似。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "ss321",
+    "kind": "solid",
+    "name": "不锈钢 321",
+    "category": "不锈钢与双相钢",
+    "aliases": [
+      "SUS321",
+      "AISI321",
+      "stainless",
+      "奥氏体"
+    ],
+    "properties": {
+      "density": 7900,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Outokumpu Core datasheet",
+      "url": "https://otke-cdn.outokumpu.com/-/media/files/products/core/outokumpu-core-range-datasheet.pdf",
+      "basis": "E and density: physical properties table; nu=0.30 engineering assumption"
+    },
+    "notes": "泊松比按常温奥氏体钢近似。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "ss347",
+    "kind": "solid",
+    "name": "不锈钢 347",
+    "category": "不锈钢与双相钢",
+    "aliases": [
+      "SUS347",
+      "AISI347",
+      "stainless",
+      "奥氏体"
+    ],
+    "properties": {
+      "density": 7900,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Outokumpu Core datasheet",
+      "url": "https://otke-cdn.outokumpu.com/-/media/files/products/core/outokumpu-core-range-datasheet.pdf",
+      "basis": "E and density: physical properties table; nu=0.30 engineering assumption"
+    },
+    "notes": "泊松比按常温奥氏体钢近似。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "ss316",
+    "kind": "solid",
+    "name": "不锈钢 316",
+    "category": "不锈钢与双相钢",
+    "aliases": [
+      "SUS316",
+      "AISI316",
+      "stainless",
+      "奥氏体"
+    ],
+    "properties": {
+      "density": 8000,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Alleima Sanmac 316/316L datasheet",
+      "url": "https://www.alleima.com/contentassets/25bc5bd6738148499b011782f7482ee9/datasheet-sanmac-316316l-en-v2025-05-09-0637-version-1.pdf/download",
+      "basis": "Room-temperature E=200 GPa, density=8.0 g/cm3; nu=0.30 engineering assumption"
+    },
+    "notes": "泊松比按常温奥氏体钢近似。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "ss316l",
+    "kind": "solid",
+    "name": "不锈钢 316L",
+    "category": "不锈钢与双相钢",
+    "aliases": [
+      "SUS316L",
+      "AISI316L",
+      "stainless",
+      "奥氏体"
+    ],
+    "properties": {
+      "density": 8000,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Alleima Sanmac 316/316L datasheet",
+      "url": "https://www.alleima.com/contentassets/25bc5bd6738148499b011782f7482ee9/datasheet-sanmac-316316l-en-v2025-05-09-0637-version-1.pdf/download",
+      "basis": "Room-temperature E=200 GPa, density=8.0 g/cm3; nu=0.30 engineering assumption"
+    },
+    "notes": "泊松比按常温奥氏体钢近似。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "duplex2205",
+    "kind": "solid",
+    "name": "双相不锈钢 2205",
+    "category": "不锈钢与双相钢",
+    "aliases": [
+      "duplex",
+      "S32205",
+      "双相钢"
+    ],
+    "properties": {
+      "density": 7800,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Outokumpu Forta datasheet",
+      "url": "https://otke-cdn.outokumpu.com/-/media/files/products/forta/outokumpu-forta-range-datasheet.pdf",
+      "basis": "Physical properties Tables 9 and 11"
+    },
+    "notes": " 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "duplex2507",
+    "kind": "solid",
+    "name": "双相不锈钢 2507",
+    "category": "不锈钢与双相钢",
+    "aliases": [
+      "duplex",
+      "S32750",
+      "双相钢"
+    ],
+    "properties": {
+      "density": 7800,
+      "young_modulus": 200000000000.0,
+      "poisson_ratio": 0.3
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Outokumpu Forta datasheet",
+      "url": "https://otke-cdn.outokumpu.com/-/media/files/products/forta/outokumpu-forta-range-datasheet.pdf",
+      "basis": "Physical properties Tables 9 and 11"
+    },
+    "notes": " 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "c11000",
+    "kind": "solid",
+    "name": "电解紫铜 C11000",
+    "category": "铜与铜合金",
+    "aliases": [
+      "C11000",
+      "ETP",
+      "紫铜"
+    ],
+    "properties": {
+      "density": 8910,
+      "young_modulus": 117210873983.856,
+      "poisson_ratio": 0.328125
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Copper Development Association · C11000",
+      "url": "https://alloys.copper.org/alloy/C11000",
+      "basis": "Density from specific gravity; E from ksi; nu derived as E/(2G)-1"
+    },
+    "notes": "泊松比由同表 E、G 的各向同性关系计算。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "c12200",
+    "kind": "solid",
+    "name": "脱氧铜管 C12200",
+    "category": "铜与铜合金",
+    "aliases": [
+      "C12200",
+      "DHP",
+      "磷脱氧铜",
+      "Cu-DHP"
+    ],
+    "properties": {
+      "density": 8940,
+      "young_modulus": 117210873983.856,
+      "poisson_ratio": 0.328125
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Copper Development Association · C12200",
+      "url": "https://alloys.copper.org/alloy/C12200",
+      "basis": "Density from specific gravity; E from ksi; nu derived as E/(2G)-1"
+    },
+    "notes": "泊松比由同表 E、G 的各向同性关系计算。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "c26000",
+    "kind": "solid",
+    "name": "黄铜 C26000（70/30）",
+    "category": "铜与铜合金",
+    "aliases": [
+      "C26000",
+      "brass",
+      "黄铜"
+    ],
+    "properties": {
+      "density": 8530,
+      "young_modulus": 110316116690.688,
+      "poisson_ratio": 0.33333333
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Copper Development Association · C26000",
+      "url": "https://alloys.copper.org/alloy/C26000",
+      "basis": "Density from specific gravity; E from ksi; nu derived as E/(2G)-1"
+    },
+    "notes": "泊松比由同表 E、G 的各向同性关系计算。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "c70600",
+    "kind": "solid",
+    "name": "铜镍合金 C70600（90/10）",
+    "category": "铜与铜合金",
+    "aliases": [
+      "C70600",
+      "CuNi10",
+      "白铜",
+      "铜镍"
+    ],
+    "properties": {
+      "density": 8940,
+      "young_modulus": 124105631277.024,
+      "poisson_ratio": 0.32352941
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Copper Development Association · C70600",
+      "url": "https://alloys.copper.org/alloy/C70600",
+      "basis": "Density from specific gravity; E from ksi; nu derived as E/(2G)-1"
+    },
+    "notes": "泊松比由同表 E、G 的各向同性关系计算。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "c71500",
+    "kind": "solid",
+    "name": "铜镍合金 C71500（70/30）",
+    "category": "铜与铜合金",
+    "aliases": [
+      "C71500",
+      "CuNi30",
+      "白铜",
+      "铜镍"
+    ],
+    "properties": {
+      "density": 8940,
+      "young_modulus": 151684660449.69598,
+      "poisson_ratio": 0.3253012
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Copper Development Association · C71500",
+      "url": "https://alloys.copper.org/alloy/C71500",
+      "basis": "Density from specific gravity; E from ksi; nu derived as E/(2G)-1"
+    },
+    "notes": "泊松比由同表 E、G 的各向同性关系计算。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "al_generic",
+    "kind": "solid",
+    "name": "铝合金（通用）",
+    "category": "铝与钛合金",
+    "aliases": [
+      "aluminum",
+      "aluminium",
+      "铝管"
+    ],
+    "properties": {
+      "density": 2770,
+      "young_modulus": 71000000000.0,
+      "poisson_ratio": 0.333
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "OpenPulse 默认铝材库",
+      "url": "https://github.com/open-pulse/OpenPulse/blob/737e2502a15e87f2cabd7ae50f62df718d1229a7/pulse/libraries/default_libraries.py",
+      "basis": "rho, E, nu from upstream Aluminum"
+    },
+    "notes": " 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "al6061",
+    "kind": "solid",
+    "name": "铝合金 6061-T6（参考）",
+    "category": "铝与钛合金",
+    "aliases": [
+      "6061",
+      "铝管",
+      "aluminum"
+    ],
+    "properties": {
+      "density": 2700,
+      "young_modulus": 69000000000.0,
+      "poisson_ratio": 0.33
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "NIST · Properties of Aluminum Alloy 6061-T6",
+      "url": "https://srd.nist.gov/NSRDS/NSRDS-NBS-61-V.pdf",
+      "basis": "Rounded room-temperature engineering values; E=69 GPa, rho=2700; nu=0.33 approximation"
+    },
+    "notes": " 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "al6082",
+    "kind": "solid",
+    "name": "铝合金 6082（参考）",
+    "category": "铝与钛合金",
+    "aliases": [
+      "6082",
+      "AlSi1MgMn",
+      "aluminum"
+    ],
+    "properties": {
+      "density": 2710,
+      "young_modulus": 70000000000.0,
+      "poisson_ratio": 0.33
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Hydro · Marine standard items",
+      "url": "https://www.hydro.com/globalassets/02-industries/transportation/marine-offshore/hydro-marine-standard-items.pdf",
+      "basis": "Physical constants for the catalogue profile alloys, density/E/nu"
+    },
+    "notes": " 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "titanium_gr2",
+    "kind": "solid",
+    "name": "工业纯钛 Grade 2（参考）",
+    "category": "铝与钛合金",
+    "aliases": [
+      "titanium",
+      "Gr2",
+      "纯钛",
+      "TA2"
+    ],
+    "properties": {
+      "density": 4510,
+      "young_modulus": 105000000000.0,
+      "poisson_ratio": 0.34
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "TIMET · Titanium Alloys",
+      "url": "https://www.timet.com/assets/local/documents/technicalmanuals/TiAlloys.pdf",
+      "basis": "Representative CP titanium E and density; nu=0.34 engineering assumption"
+    },
+    "notes": "常温各向同性近似，泊松比为估计。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "inconel625",
+    "kind": "solid",
+    "name": "镍基合金 INCONEL 625（退火）",
+    "category": "镍基耐蚀合金",
+    "aliases": [
+      "N06625",
+      "inconel",
+      "镍基"
+    ],
+    "properties": {
+      "density": 8440,
+      "young_modulus": 207500000000.0,
+      "poisson_ratio": 0.278
+    },
+    "temperature_c": 21.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Special Metals · INCONEL alloy 625",
+      "url": "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-625.pdf",
+      "basis": "Density Table 2, annealed dynamic E and nu Table 4 at 21 C"
+    },
+    "notes": " 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "monel400",
+    "kind": "solid",
+    "name": "镍铜合金 MONEL 400（参考）",
+    "category": "镍基耐蚀合金",
+    "aliases": [
+      "N04400",
+      "monel",
+      "蒙乃尔"
+    ],
+    "properties": {
+      "density": 8800,
+      "young_modulus": 179000000000.0,
+      "poisson_ratio": 0.36641221
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Elgiloy Specialty Metals · Monel Alloy 400",
+      "url": "https://www.elgiloy.com/wire-monel-alloy-400",
+      "basis": "rho, E, G at 20 C; nu derived from E/(2G)-1"
+    },
+    "notes": "采用供应商物性表，泊松比由 E、G 推算。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "hastelloy_c276",
+    "kind": "solid",
+    "name": "镍基合金 HASTELLOY C-276",
+    "category": "镍基耐蚀合金",
+    "aliases": [
+      "N10276",
+      "C276",
+      "哈氏合金"
+    ],
+    "properties": {
+      "density": 8890,
+      "young_modulus": 205000000000.0,
+      "poisson_ratio": 0.31
+    },
+    "temperature_c": 20.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "Haynes International · HASTELLOY C-276",
+      "url": "https://haynesintl.com/en/alloys/alloy-portfolio/corrosion-resistant-alloys/hastelloy-c-276/",
+      "basis": "Physical properties: room-temperature density, dynamic modulus, Poisson ratio"
+    },
+    "notes": " 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "pe100",
+    "kind": "solid",
+    "name": "聚乙烯 PE100",
+    "category": "热塑性管材",
+    "aliases": [
+      "HDPE",
+      "PE",
+      "PE100",
+      "聚乙烯"
+    ],
+    "properties": {
+      "density": 960,
+      "young_modulus": 1100000000.0,
+      "poisson_ratio": 0.45
+    },
+    "temperature_c": 23.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "SIMONA · Technical Handbook",
+      "url": "https://www.simona-cz.com/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf",
+      "basis": "PE100 black/natural: density and tensile E, printed p28"
+    },
+    "notes": "泊松比为工程近似；短期拉伸模量不能代表长期蠕变或任意频率下的动态模量。参考试验温度约 23 °C。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "pph",
+    "kind": "solid",
+    "name": "聚丙烯 PP-H",
+    "category": "热塑性管材",
+    "aliases": [
+      "PP",
+      "PP-H",
+      "聚丙烯"
+    ],
+    "properties": {
+      "density": 900,
+      "young_modulus": 1400000000.0,
+      "poisson_ratio": 0.42
+    },
+    "temperature_c": 23.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "SIMONA · Technical Handbook",
+      "url": "https://www.simona-cz.com/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf",
+      "basis": "PP-H natural: density and tensile E, printed p30"
+    },
+    "notes": "泊松比为工程近似；短期拉伸模量不能代表长期蠕变或任意频率下的动态模量。参考试验温度约 23 °C。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "ppc",
+    "kind": "solid",
+    "name": "共聚聚丙烯 PP-C",
+    "category": "热塑性管材",
+    "aliases": [
+      "PP-C",
+      "共聚聚丙烯"
+    ],
+    "properties": {
+      "density": 910,
+      "young_modulus": 1200000000.0,
+      "poisson_ratio": 0.42
+    },
+    "temperature_c": 23.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "SIMONA · Technical Handbook",
+      "url": "https://www.simona-cz.com/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf",
+      "basis": "PP-C: density and tensile E, printed p30"
+    },
+    "notes": "泊松比为工程近似；短期拉伸模量不能代表长期蠕变或任意频率下的动态模量。参考试验温度约 23 °C。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "pvcu",
+    "kind": "solid",
+    "name": "硬聚氯乙烯 PVC-U",
+    "category": "热塑性管材",
+    "aliases": [
+      "PVC",
+      "UPVC",
+      "PVC-U",
+      "聚氯乙烯"
+    ],
+    "properties": {
+      "density": 1440,
+      "young_modulus": 3300000000.0,
+      "poisson_ratio": 0.38
+    },
+    "temperature_c": 23.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "SIMONA · Technical Handbook",
+      "url": "https://www.simona-cz.com/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf",
+      "basis": "PVC-CAW: density and tensile E, printed p31"
+    },
+    "notes": "泊松比为工程近似；短期拉伸模量不能代表长期蠕变或任意频率下的动态模量。参考试验温度约 23 °C。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "cpvc",
+    "kind": "solid",
+    "name": "氯化聚氯乙烯 CPVC",
+    "category": "热塑性管材",
+    "aliases": [
+      "CPVC",
+      "PVC-C",
+      "氯化聚氯乙烯"
+    ],
+    "properties": {
+      "density": 1520,
+      "young_modulus": 2500000000.0,
+      "poisson_ratio": 0.38
+    },
+    "temperature_c": 23.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "SIMONA · Technical Handbook",
+      "url": "https://www.simona-cz.com/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf",
+      "basis": "CPVC CORZAN Industrial Grade: density and tensile E, printed p31"
+    },
+    "notes": "泊松比为工程近似；短期拉伸模量不能代表长期蠕变或任意频率下的动态模量。参考试验温度约 23 °C。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "pvdf",
+    "kind": "solid",
+    "name": "聚偏氟乙烯 PVDF",
+    "category": "热塑性管材",
+    "aliases": [
+      "PVDF",
+      "聚偏氟乙烯"
+    ],
+    "properties": {
+      "density": 1780,
+      "young_modulus": 2400000000.0,
+      "poisson_ratio": 0.35
+    },
+    "temperature_c": 23.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "SIMONA · Technical Handbook",
+      "url": "https://www.simona-cz.com/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf",
+      "basis": "PVDF: density p23, representative tensile E p39"
+    },
+    "notes": "泊松比为工程近似；短期拉伸模量不能代表长期蠕变或任意频率下的动态模量。参考试验温度约 23 °C。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  },
+  {
+    "id": "pfa",
+    "kind": "solid",
+    "name": "氟塑料 PFA（衬里参考）",
+    "category": "热塑性管材",
+    "aliases": [
+      "PFA",
+      "氟塑料",
+      "衬里"
+    ],
+    "properties": {
+      "density": 2170,
+      "young_modulus": 650000000.0,
+      "poisson_ratio": 0.46
+    },
+    "temperature_c": 23.0,
+    "pressure_pa": null,
+    "phase": "固体",
+    "source": {
+      "title": "SIMONA · Technical Handbook",
+      "url": "https://www.simona-cz.com/fileadmin/user_upload/Medien/Mediacenter/Technische_Informationen/technical.Handbook_SIMONA_Plastics.pdf",
+      "basis": "PFA: density p23; midpoint of E range 600-700 MPa p39"
+    },
+    "notes": "泊松比为工程近似；短期拉伸模量不能代表长期蠕变或任意频率下的动态模量。参考试验温度约 23 °C。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+  }
+]

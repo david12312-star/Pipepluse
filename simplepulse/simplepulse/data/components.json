@@ -1,0 +1,598 @@
+[
+  {
+    "id": "flange_0",
+    "kind": "flange",
+    "name": "WN Class 150 · NPS 1",
+    "source": "https://tecnicatubal.com/wp-content/uploads/2018/08/WN-150.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0335,
+        "thickness": 0.0034000000000000002
+      },
+      "profile": {
+        "variant": "WN",
+        "flange_diameter": 0.10790000000000001,
+        "flange_thickness": 0.0143,
+        "hub_diameter": 0.0492,
+        "bolt_circle": 0.07940000000000001,
+        "bolt_count": 4,
+        "bolt_diameter": 0.0159
+      },
+      "mass": 1.1
+    },
+    "geometry": {
+      "length": 0.055600000000000004
+    },
+    "notes": "厂家 B16.5 尺寸表；孔径为表列值，内孔 J 对应 STD。质量采用表列参考值；法兰盘/孔为外观，计算仍为等效梁。"
+  },
+  {
+    "id": "flange_1",
+    "kind": "flange",
+    "name": "WN Class 150 · NPS 1 1/2",
+    "source": "https://tecnicatubal.com/wp-content/uploads/2018/08/WN-150.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.048299999999999996,
+        "thickness": 0.0036999999999999993
+      },
+      "profile": {
+        "variant": "WN",
+        "flange_diameter": 0.127,
+        "flange_thickness": 0.0175,
+        "hub_diameter": 0.06509999999999999,
+        "bolt_circle": 0.0984,
+        "bolt_count": 4,
+        "bolt_diameter": 0.0159
+      },
+      "mass": 1.8
+    },
+    "geometry": {
+      "length": 0.0619
+    },
+    "notes": "厂家 B16.5 尺寸表；孔径为表列值，内孔 J 对应 STD。质量采用表列参考值；法兰盘/孔为外观，计算仍为等效梁。"
+  },
+  {
+    "id": "flange_2",
+    "kind": "flange",
+    "name": "WN Class 150 · NPS 2",
+    "source": "https://tecnicatubal.com/wp-content/uploads/2018/08/WN-150.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0603,
+        "thickness": 0.003849999999999998
+      },
+      "profile": {
+        "variant": "WN",
+        "flange_diameter": 0.1524,
+        "flange_thickness": 0.019,
+        "hub_diameter": 0.0778,
+        "bolt_circle": 0.1206,
+        "bolt_count": 4,
+        "bolt_diameter": 0.019
+      },
+      "mass": 2.7
+    },
+    "geometry": {
+      "length": 0.0635
+    },
+    "notes": "厂家 B16.5 尺寸表；孔径为表列值，内孔 J 对应 STD。质量采用表列参考值；法兰盘/孔为外观，计算仍为等效梁。"
+  },
+  {
+    "id": "flange_3",
+    "kind": "flange",
+    "name": "WN Class 150 · NPS 3",
+    "source": "https://tecnicatubal.com/wp-content/uploads/2018/08/WN-150.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0889,
+        "thickness": 0.005450000000000003
+      },
+      "profile": {
+        "variant": "WN",
+        "flange_diameter": 0.1905,
+        "flange_thickness": 0.0238,
+        "hub_diameter": 0.10790000000000001,
+        "bolt_circle": 0.1524,
+        "bolt_count": 4,
+        "bolt_diameter": 0.019
+      },
+      "mass": 5.2
+    },
+    "geometry": {
+      "length": 0.0698
+    },
+    "notes": "厂家 B16.5 尺寸表；孔径为表列值，内孔 J 对应 STD。质量采用表列参考值；法兰盘/孔为外观，计算仍为等效梁。"
+  },
+  {
+    "id": "flange_4",
+    "kind": "flange",
+    "name": "WN Class 150 · NPS 4",
+    "source": "https://tecnicatubal.com/wp-content/uploads/2018/08/WN-150.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143,
+        "thickness": 0.005949999999999996
+      },
+      "profile": {
+        "variant": "WN",
+        "flange_diameter": 0.2286,
+        "flange_thickness": 0.0238,
+        "hub_diameter": 0.1349,
+        "bolt_circle": 0.1905,
+        "bolt_count": 8,
+        "bolt_diameter": 0.019
+      },
+      "mass": 7.5
+    },
+    "geometry": {
+      "length": 0.0762
+    },
+    "notes": "厂家 B16.5 尺寸表；孔径为表列值，内孔 J 对应 STD。质量采用表列参考值；法兰盘/孔为外观，计算仍为等效梁。"
+  },
+  {
+    "id": "flange_5",
+    "kind": "flange",
+    "name": "WN Class 150 · NPS 6",
+    "source": "https://tecnicatubal.com/wp-content/uploads/2018/08/WN-150.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1684,
+        "thickness": 0.007100000000000008
+      },
+      "profile": {
+        "variant": "WN",
+        "flange_diameter": 0.2794,
+        "flange_thickness": 0.0254,
+        "hub_diameter": 0.1921,
+        "bolt_circle": 0.24130000000000001,
+        "bolt_count": 8,
+        "bolt_diameter": 0.0222
+      },
+      "mass": 11.0
+    },
+    "geometry": {
+      "length": 0.0889
+    },
+    "notes": "厂家 B16.5 尺寸表；孔径为表列值，内孔 J 对应 STD。质量采用表列参考值；法兰盘/孔为外观，计算仍为等效梁。"
+  },
+  {
+    "id": "elbow_6",
+    "kind": "elbow",
+    "name": "B16.9 2018 · NPS 2 · 90° LR",
+    "source": "https://files.engineering.com/files/cbce8d77-24c9-42f7-b96d-41651c7296f7/ASME-B16.9-2018.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0603
+      }
+    },
+    "geometry": {
+      "radius": 0.076,
+      "angle": 90.0
+    },
+    "notes": "表 6.1-1，90°长半径；壁厚保留当前设置，须另行核对。"
+  },
+  {
+    "id": "tee_7",
+    "kind": "tee",
+    "name": "B16.9 2018 · NPS 2 · 等径三通",
+    "source": "https://files.engineering.com/files/cbce8d77-24c9-42f7-b96d-41651c7296f7/ASME-B16.9-2018.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0603
+      },
+      "branch_section": {
+        "outer_diameter": 0.0603
+      }
+    },
+    "geometry": {
+      "left": 0.064,
+      "right": 0.064,
+      "branch": 0.064
+    },
+    "notes": "表 6.1-7；壁厚保留当前设置。"
+  },
+  {
+    "id": "elbow_8",
+    "kind": "elbow",
+    "name": "B16.9 2018 · NPS 3 · 90° LR",
+    "source": "https://files.engineering.com/files/cbce8d77-24c9-42f7-b96d-41651c7296f7/ASME-B16.9-2018.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0889
+      }
+    },
+    "geometry": {
+      "radius": 0.114,
+      "angle": 90.0
+    },
+    "notes": "表 6.1-1，90°长半径；壁厚保留当前设置，须另行核对。"
+  },
+  {
+    "id": "tee_9",
+    "kind": "tee",
+    "name": "B16.9 2018 · NPS 3 · 等径三通",
+    "source": "https://files.engineering.com/files/cbce8d77-24c9-42f7-b96d-41651c7296f7/ASME-B16.9-2018.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0889
+      },
+      "branch_section": {
+        "outer_diameter": 0.0889
+      }
+    },
+    "geometry": {
+      "left": 0.086,
+      "right": 0.086,
+      "branch": 0.086
+    },
+    "notes": "表 6.1-7；壁厚保留当前设置。"
+  },
+  {
+    "id": "elbow_10",
+    "kind": "elbow",
+    "name": "B16.9 2018 · NPS 4 · 90° LR",
+    "source": "https://files.engineering.com/files/cbce8d77-24c9-42f7-b96d-41651c7296f7/ASME-B16.9-2018.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143
+      }
+    },
+    "geometry": {
+      "radius": 0.152,
+      "angle": 90.0
+    },
+    "notes": "表 6.1-1，90°长半径；壁厚保留当前设置，须另行核对。"
+  },
+  {
+    "id": "tee_11",
+    "kind": "tee",
+    "name": "B16.9 2018 · NPS 4 · 等径三通",
+    "source": "https://files.engineering.com/files/cbce8d77-24c9-42f7-b96d-41651c7296f7/ASME-B16.9-2018.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143
+      },
+      "branch_section": {
+        "outer_diameter": 0.1143
+      }
+    },
+    "geometry": {
+      "left": 0.105,
+      "right": 0.105,
+      "branch": 0.105
+    },
+    "notes": "表 6.1-7；壁厚保留当前设置。"
+  },
+  {
+    "id": "elbow_12",
+    "kind": "elbow",
+    "name": "B16.9 2018 · NPS 6 · 90° LR",
+    "source": "https://files.engineering.com/files/cbce8d77-24c9-42f7-b96d-41651c7296f7/ASME-B16.9-2018.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1683
+      }
+    },
+    "geometry": {
+      "radius": 0.229,
+      "angle": 90.0
+    },
+    "notes": "表 6.1-1，90°长半径；壁厚保留当前设置，须另行核对。"
+  },
+  {
+    "id": "tee_13",
+    "kind": "tee",
+    "name": "B16.9 2018 · NPS 6 · 等径三通",
+    "source": "https://files.engineering.com/files/cbce8d77-24c9-42f7-b96d-41651c7296f7/ASME-B16.9-2018.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1683
+      },
+      "branch_section": {
+        "outer_diameter": 0.1683
+      }
+    },
+    "geometry": {
+      "left": 0.143,
+      "right": 0.143,
+      "branch": 0.143
+    },
+    "notes": "表 6.1-7；壁厚保留当前设置。"
+  },
+  {
+    "id": "reducer_14",
+    "kind": "reducer",
+    "name": "B16.9 2024 · NPS 4 × 3 · 同心",
+    "source": "https://semetalgroup.com/wp-content/uploads/ASME-B16.9-2024-Buttwelding-Reducer-Dimension.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143
+      },
+      "end_section": {
+        "outer_diameter": 0.0889
+      },
+      "profile": {
+        "variant": "concentric",
+        "offset_angle": 0.0
+      }
+    },
+    "geometry": {
+      "length": 0.102
+    },
+    "notes": "轴向长度来自尺寸表；壁厚保留当前设置。偏心型默认外壁齐平，中心线偏置参与计算。"
+  },
+  {
+    "id": "reducer_15",
+    "kind": "reducer",
+    "name": "B16.9 2024 · NPS 4 × 3 · 偏心",
+    "source": "https://semetalgroup.com/wp-content/uploads/ASME-B16.9-2024-Buttwelding-Reducer-Dimension.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143
+      },
+      "end_section": {
+        "outer_diameter": 0.0889
+      },
+      "profile": {
+        "variant": "eccentric",
+        "offset_angle": 0.0
+      }
+    },
+    "geometry": {
+      "length": 0.102
+    },
+    "notes": "轴向长度来自尺寸表；壁厚保留当前设置。偏心型默认外壁齐平，中心线偏置参与计算。"
+  },
+  {
+    "id": "reducer_16",
+    "kind": "reducer",
+    "name": "B16.9 2024 · NPS 4 × 2 · 同心",
+    "source": "https://semetalgroup.com/wp-content/uploads/ASME-B16.9-2024-Buttwelding-Reducer-Dimension.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143
+      },
+      "end_section": {
+        "outer_diameter": 0.0603
+      },
+      "profile": {
+        "variant": "concentric",
+        "offset_angle": 0.0
+      }
+    },
+    "geometry": {
+      "length": 0.102
+    },
+    "notes": "轴向长度来自尺寸表；壁厚保留当前设置。偏心型默认外壁齐平，中心线偏置参与计算。"
+  },
+  {
+    "id": "reducer_17",
+    "kind": "reducer",
+    "name": "B16.9 2024 · NPS 4 × 2 · 偏心",
+    "source": "https://semetalgroup.com/wp-content/uploads/ASME-B16.9-2024-Buttwelding-Reducer-Dimension.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143
+      },
+      "end_section": {
+        "outer_diameter": 0.0603
+      },
+      "profile": {
+        "variant": "eccentric",
+        "offset_angle": 0.0
+      }
+    },
+    "geometry": {
+      "length": 0.102
+    },
+    "notes": "轴向长度来自尺寸表；壁厚保留当前设置。偏心型默认外壁齐平，中心线偏置参与计算。"
+  },
+  {
+    "id": "reducer_18",
+    "kind": "reducer",
+    "name": "B16.9 2024 · NPS 6 × 4 · 同心",
+    "source": "https://semetalgroup.com/wp-content/uploads/ASME-B16.9-2024-Buttwelding-Reducer-Dimension.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1683
+      },
+      "end_section": {
+        "outer_diameter": 0.1143
+      },
+      "profile": {
+        "variant": "concentric",
+        "offset_angle": 0.0
+      }
+    },
+    "geometry": {
+      "length": 0.14
+    },
+    "notes": "轴向长度来自尺寸表；壁厚保留当前设置。偏心型默认外壁齐平，中心线偏置参与计算。"
+  },
+  {
+    "id": "reducer_19",
+    "kind": "reducer",
+    "name": "B16.9 2024 · NPS 6 × 4 · 偏心",
+    "source": "https://semetalgroup.com/wp-content/uploads/ASME-B16.9-2024-Buttwelding-Reducer-Dimension.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1683
+      },
+      "end_section": {
+        "outer_diameter": 0.1143
+      },
+      "profile": {
+        "variant": "eccentric",
+        "offset_angle": 0.0
+      }
+    },
+    "geometry": {
+      "length": 0.14
+    },
+    "notes": "轴向长度来自尺寸表；壁厚保留当前设置。偏心型默认外壁齐平，中心线偏置参与计算。"
+  },
+  {
+    "id": "reducer_20",
+    "kind": "reducer",
+    "name": "B16.9 2024 · NPS 8 × 6 · 同心",
+    "source": "https://semetalgroup.com/wp-content/uploads/ASME-B16.9-2024-Buttwelding-Reducer-Dimension.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.2191
+      },
+      "end_section": {
+        "outer_diameter": 0.1683
+      },
+      "profile": {
+        "variant": "concentric",
+        "offset_angle": 0.0
+      }
+    },
+    "geometry": {
+      "length": 0.152
+    },
+    "notes": "轴向长度来自尺寸表；壁厚保留当前设置。偏心型默认外壁齐平，中心线偏置参与计算。"
+  },
+  {
+    "id": "reducer_21",
+    "kind": "reducer",
+    "name": "B16.9 2024 · NPS 8 × 6 · 偏心",
+    "source": "https://semetalgroup.com/wp-content/uploads/ASME-B16.9-2024-Buttwelding-Reducer-Dimension.pdf",
+    "values": {
+      "section": {
+        "outer_diameter": 0.2191
+      },
+      "end_section": {
+        "outer_diameter": 0.1683
+      },
+      "profile": {
+        "variant": "eccentric",
+        "offset_angle": 0.0
+      }
+    },
+    "geometry": {
+      "length": 0.152
+    },
+    "notes": "轴向长度来自尺寸表；壁厚保留当前设置。偏心型默认外壁齐平，中心线偏置参与计算。"
+  },
+  {
+    "id": "valve_22",
+    "kind": "valve",
+    "name": "用户起步模板 · DN50 闸阀（非标准尺寸）",
+    "source": "user-template",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0603
+      },
+      "profile": {
+        "variant": "gate",
+        "body_diameter": 0.09648000000000001,
+        "handwheel_diameter": 0.1206
+      }
+    },
+    "geometry": {
+      "length": 0.1206
+    },
+    "notes": "仅为可编辑几何起步模板；不填入通用厂家质量、惯量、刚度或额定压力。求解前按实际设备资料核对，支持另存用户模板。"
+  },
+  {
+    "id": "valve_23",
+    "kind": "valve",
+    "name": "用户起步模板 · DN100 闸阀（非标准尺寸）",
+    "source": "user-template",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143
+      },
+      "profile": {
+        "variant": "gate",
+        "body_diameter": 0.18288000000000001,
+        "handwheel_diameter": 0.2286
+      }
+    },
+    "geometry": {
+      "length": 0.2286
+    },
+    "notes": "仅为可编辑几何起步模板；不填入通用厂家质量、惯量、刚度或额定压力。求解前按实际设备资料核对，支持另存用户模板。"
+  },
+  {
+    "id": "valve_24",
+    "kind": "valve",
+    "name": "用户起步模板 · DN150 闸阀（非标准尺寸）",
+    "source": "user-template",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1683
+      },
+      "profile": {
+        "variant": "gate",
+        "body_diameter": 0.26928,
+        "handwheel_diameter": 0.3366
+      }
+    },
+    "geometry": {
+      "length": 0.3366
+    },
+    "notes": "仅为可编辑几何起步模板；不填入通用厂家质量、惯量、刚度或额定压力。求解前按实际设备资料核对，支持另存用户模板。"
+  },
+  {
+    "id": "expansion_joint_25",
+    "kind": "expansion_joint",
+    "name": "用户起步模板 · DN50 波纹膨胀节（非标准尺寸）",
+    "source": "user-template",
+    "values": {
+      "section": {
+        "outer_diameter": 0.0603
+      },
+      "profile": {
+        "variant": "bellows",
+        "bellows_diameter": 0.07839,
+        "bellows_count": 8
+      }
+    },
+    "geometry": {
+      "length": 0.1206
+    },
+    "notes": "仅为可编辑几何起步模板；不填入通用厂家质量、惯量、刚度或额定压力。求解前按实际设备资料核对，支持另存用户模板。"
+  },
+  {
+    "id": "expansion_joint_26",
+    "kind": "expansion_joint",
+    "name": "用户起步模板 · DN100 波纹膨胀节（非标准尺寸）",
+    "source": "user-template",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1143
+      },
+      "profile": {
+        "variant": "bellows",
+        "bellows_diameter": 0.14859,
+        "bellows_count": 8
+      }
+    },
+    "geometry": {
+      "length": 0.2286
+    },
+    "notes": "仅为可编辑几何起步模板；不填入通用厂家质量、惯量、刚度或额定压力。求解前按实际设备资料核对，支持另存用户模板。"
+  },
+  {
+    "id": "expansion_joint_27",
+    "kind": "expansion_joint",
+    "name": "用户起步模板 · DN150 波纹膨胀节（非标准尺寸）",
+    "source": "user-template",
+    "values": {
+      "section": {
+        "outer_diameter": 0.1683
+      },
+      "profile": {
+        "variant": "bellows",
+        "bellows_diameter": 0.21879,
+        "bellows_count": 8
+      }
+    },
+    "geometry": {
+      "length": 0.3366
+    },
+    "notes": "仅为可编辑几何起步模板；不填入通用厂家质量、惯量、刚度或额定压力。求解前按实际设备资料核对，支持另存用户模板。"
+  }
+]

@@ -1,0 +1,281 @@
+{
+  "version": 2,
+  "name": "04 换热器循环热水接管 · 变径与阀门",
+  "material": {
+    "density": 7900,
+    "young_modulus": 200000000000.0,
+    "poisson_ratio": 0.3
+  },
+  "section": {
+    "outer_diameter": 0.1683,
+    "thickness": 0.00711,
+    "shear_factor": "auto",
+    "insulation_thickness": 0.04,
+    "insulation_density": 120.0
+  },
+  "fluid_density": 983.195824,
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        1.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        1.95,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 4,
+      "xyz": [
+        2.25,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 5,
+      "xyz": [
+        3.45,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 6,
+      "xyz": [
+        3.75,
+        0.3,
+        0.0
+      ]
+    },
+    {
+      "id": 7,
+      "xyz": [
+        3.75,
+        1.8,
+        0.0
+      ]
+    }
+  ],
+  "components": [
+    {
+      "mesh_size": 0.03,
+      "type": "pipe",
+      "start": 1,
+      "end": 2,
+      "id": 1
+    },
+    {
+      "end_section": {
+        "outer_diameter": 0.1143,
+        "thickness": 0.00602
+      },
+      "mesh_size": 0.01875,
+      "type": "reducer",
+      "start": 2,
+      "end": 3,
+      "id": 2
+    },
+    {
+      "section": {
+        "outer_diameter": 0.1143,
+        "thickness": 0.00602
+      },
+      "mass": 18.0,
+      "inertia": [
+        0.04,
+        0.08,
+        0.08
+      ],
+      "stiffness_scale": 10.0,
+      "mesh_size": 0.025,
+      "type": "valve",
+      "start": 3,
+      "end": 4,
+      "id": 3
+    },
+    {
+      "mesh_size": 0.03,
+      "section": {
+        "outer_diameter": 0.1143,
+        "thickness": 0.00602
+      },
+      "type": "pipe",
+      "start": 4,
+      "end": 5,
+      "id": 4
+    },
+    {
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "radius": 0.3,
+      "angle": 90,
+      "section": {
+        "outer_diameter": 0.1143,
+        "thickness": 0.00602
+      },
+      "mesh_size": 0.08,
+      "type": "elbow",
+      "start": 5,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "end": 6,
+      "id": 5,
+      "divisions": 72
+    },
+    {
+      "mesh_size": 0.03,
+      "section": {
+        "outer_diameter": 0.1143,
+        "thickness": 0.00602
+      },
+      "type": "pipe",
+      "start": 6,
+      "end": 7,
+      "id": 6
+    }
+  ],
+  "supports": [
+    {
+      "node": 1,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz",
+        "rx",
+        "ry",
+        "rz"
+      ],
+      "springs": {}
+    },
+    {
+      "node": 4,
+      "fixed": [],
+      "springs": {
+        "uy": 4000000.0,
+        "uz": 4000000.0
+      }
+    },
+    {
+      "node": 7,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz",
+        "rx",
+        "ry",
+        "rz"
+      ],
+      "springs": {}
+    }
+  ],
+  "masses": [],
+  "analysis": {
+    "modes": 12,
+    "method": "auto"
+  },
+  "material_selections": {
+    "solid": {
+      "id": "ss304",
+      "kind": "solid",
+      "name": "不锈钢 304",
+      "category": "不锈钢与双相钢",
+      "aliases": [
+        "SUS304",
+        "AISI304",
+        "stainless",
+        "奥氏体"
+      ],
+      "properties": {
+        "density": 7900,
+        "young_modulus": 200000000000.0,
+        "poisson_ratio": 0.3
+      },
+      "temperature_c": 20.0,
+      "pressure_pa": null,
+      "phase": "固体",
+      "source": {
+        "title": "Outokumpu Core datasheet",
+        "url": "https://otke-cdn.outokumpu.com/-/media/files/products/core/outokumpu-core-range-datasheet.pdf",
+        "basis": "E and density: physical properties table; nu=0.30 engineering assumption"
+      },
+      "notes": "泊松比按常温奥氏体钢近似。 常温线弹性参考值；不包含许用应力、温度折减或采购牌号等同性。"
+    },
+    "fluid": {
+      "id": "water_60",
+      "kind": "fluid",
+      "name": "热水（60 °C）",
+      "category": "水与蒸汽",
+      "aliases": [
+        "water",
+        "热水"
+      ],
+      "properties": {
+        "density": 983.195824,
+        "speed_of_sound": 1550.973453
+      },
+      "temperature_c": 60,
+      "pressure_pa": 101325,
+      "phase": "液体",
+      "source": {
+        "title": "CoolProp 7.2.0 · Water",
+        "url": "https://coolprop.org/fluid_properties/fluids/Water.html",
+        "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+      },
+      "notes": "固定参考工况，不会按工程温压自动换算。"
+    }
+  },
+  "acoustic": {
+    "speed_of_sound": 1550.973453,
+    "boundaries": [
+      {
+        "node": 1,
+        "type": "pressure",
+        "real": 3000.0,
+        "imag": 0.0
+      },
+      {
+        "node": 7,
+        "type": "impedance",
+        "impedance_basis": "specific",
+        "real": 3049821.2442489206,
+        "imag": 457473.18663733813
+      }
+    ],
+    "analysis": {
+      "kind": "coupled",
+      "fmin": 5.0,
+      "fmax": 180.0,
+      "points": 151,
+      "wave_method": "fetm",
+      "wall_compliance": true,
+      "acoustic_loss_factor": 0.02,
+      "loss_factor": 0.03,
+      "rayleigh_alpha": 0.0,
+      "rayleigh_beta": 0.0,
+      "damping_scope": "elements",
+      "capped": true
+    }
+  }
+}

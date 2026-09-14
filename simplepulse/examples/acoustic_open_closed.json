@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "name": "声学基准：2 m 开口—封闭直管",
+  "fluid_density": 1.2041,
+  "section": {"outer_diameter": 0.1143, "thickness": 0.006},
+  "nodes": [{"id": 1, "xyz": [0, 0, 0]}, {"id": 2, "xyz": [2, 0, 0]}],
+  "components": [{"id": 1, "type": "pipe", "start": 1, "end": 2, "mesh_size": 0.02}],
+  "supports": [],
+  "masses": [],
+  "analysis": {"modes": 12, "method": "auto"},
+  "acoustic": {
+    "speed_of_sound": 343,
+    "boundaries": [{"node": 1, "type": "open"}, {"node": 2, "type": "closed"}],
+    "analysis": {"kind": "modal", "modes": 6, "method": "auto"}
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "name": "阀门与膨胀节惯量输入示例（数值仅供演示）",
+  "material": {"young_modulus": 210000000000, "density": 7850, "poisson_ratio": 0.3},
+  "section": {
+    "outer_diameter": 0.1143, "thickness": 0.006, "shear_factor": "auto",
+    "insulation_thickness": 0.03, "insulation_density": 150
+  },
+  "fluid_density": 1000,
+  "nodes": [
+    {"id": 1, "xyz": [0, 0, 0]},
+    {"id": 2, "xyz": [1.2, 0, 0]},
+    {"id": 3, "xyz": [1.45, 0, 0]},
+    {"id": 4, "xyz": [1.7, 0, 0]},
+    {"id": 5, "xyz": [2.7, 0, 0]}
+  ],
+  "components": [
+    {"id": 1, "type": "pipe", "start": 1, "end": 2, "mesh_size": 0.05},
+    {"id": 2, "type": "valve", "start": 2, "end": 3, "mesh_size": 0.05,
+      "mass": 12, "inertia": [0.03, 0.07, 0.07], "stiffness_scale": 10},
+    {"id": 3, "type": "expansion_joint", "start": 3, "end": 4,
+      "mass": 4, "inertia": [0.01, 0.02, 0.02], "joint_stiffness": [1000000, 200000, 200000, 30000, 10000, 10000]},
+    {"id": 4, "type": "pipe", "start": 4, "end": 5, "mesh_size": 0.05}
+  ],
+  "supports": [
+    {"node": 1, "fixed": "all"},
+    {"node": 5, "fixed": [], "springs": {"uy": 200000, "uz": 200000}}
+  ],
+  "masses": [],
+  "analysis": {"modes": 12, "method": "auto"}
+}

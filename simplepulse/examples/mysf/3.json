@@ -1,0 +1,300 @@
+{
+  "version": 2,
+  "name": "三通支路 · 充液管系",
+  "material": {
+    "young_modulus": 210000000000.0,
+    "density": 7850.0,
+    "poisson_ratio": 0.3
+  },
+  "section": {
+    "outer_diameter": 0.1143,
+    "thickness": 0.006,
+    "shear_factor": "auto",
+    "insulation_thickness": 0.0,
+    "insulation_density": 0.0
+  },
+  "fluid_density": 998.20715,
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        1.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        2.5,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 4,
+      "xyz": [
+        2.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 5,
+      "xyz": [
+        2.0,
+        0.8,
+        0.0
+      ]
+    },
+    {
+      "id": 6,
+      "xyz": [
+        2.75,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 7,
+      "xyz": [
+        3.05,
+        0.3,
+        0.0
+      ]
+    },
+    {
+      "id": 8,
+      "xyz": [
+        3.05,
+        1.5,
+        0.0
+      ]
+    },
+    {
+      "id": 9,
+      "xyz": [
+        2.0,
+        1.15,
+        0.0
+      ]
+    },
+    {
+      "id": 10,
+      "xyz": [
+        2.0,
+        1.25,
+        0.0
+      ]
+    }
+  ],
+  "components": [
+    {
+      "type": "pipe",
+      "start": 1,
+      "end": 2,
+      "id": 1
+    },
+    {
+      "branch_section": {
+        "outer_diameter": 0.0889,
+        "thickness": 0.005
+      },
+      "type": "tee",
+      "start": 2,
+      "end": 3,
+      "center": 4,
+      "branch": 5,
+      "id": 2
+    },
+    {
+      "mass": 12,
+      "stiffness_scale": 10,
+      "type": "valve",
+      "start": 3,
+      "end": 6,
+      "id": 3
+    },
+    {
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "radius": 0.3,
+      "angle": 90,
+      "bending_flexibility": 1.0,
+      "type": "elbow",
+      "start": 6,
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "end": 7,
+      "id": 4
+    },
+    {
+      "type": "pipe",
+      "start": 7,
+      "end": 8,
+      "id": 5
+    },
+    {
+      "section": {
+        "outer_diameter": 0.0889,
+        "thickness": 0.005
+      },
+      "end_section": {
+        "outer_diameter": 0.0603,
+        "thickness": 0.004
+      },
+      "type": "reducer",
+      "start": 5,
+      "end": 9,
+      "id": 6
+    },
+    {
+      "mass": 3,
+      "section": {
+        "outer_diameter": 0.0603,
+        "thickness": 0.004
+      },
+      "type": "flange",
+      "start": 9,
+      "end": 10,
+      "id": 7
+    }
+  ],
+  "supports": [
+    {
+      "node": 1,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz",
+        "rx",
+        "ry",
+        "rz"
+      ],
+      "springs": {}
+    },
+    {
+      "node": 4,
+      "fixed": [],
+      "springs": {
+        "uz": 200000.0
+      }
+    },
+    {
+      "node": 7,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz"
+      ],
+      "springs": {}
+    },
+    {
+      "node": 2,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz"
+      ],
+      "springs": {}
+    },
+    {
+      "node": 5,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz"
+      ],
+      "springs": {}
+    },
+    {
+      "node": 6,
+      "fixed": [
+        "ux",
+        "uy",
+        "uz"
+      ],
+      "springs": {}
+    }
+  ],
+  "masses": [],
+  "analysis": {
+    "modes": 12,
+    "method": "auto"
+  },
+  "material_selections": {
+    "fluid": {
+      "aliases": [
+        "water",
+        "冷却水",
+        "淡水"
+      ],
+      "category": "水与蒸汽",
+      "id": "water_20",
+      "kind": "fluid",
+      "name": "水 / 纯水（20 °C）",
+      "notes": "固定参考工况，不会按工程温压自动换算。",
+      "phase": "液体",
+      "pressure_pa": 101325,
+      "properties": {
+        "density": 998.20715,
+        "speed_of_sound": 1482.346175
+      },
+      "source": {
+        "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13",
+        "title": "CoolProp 7.2.0 · Water",
+        "url": "https://coolprop.org/fluid_properties/fluids/Water.html"
+      },
+      "temperature_c": 20
+    }
+  },
+  "acoustic": {
+    "speed_of_sound": 1482.346175,
+    "boundaries": [
+      {
+        "node": 1,
+        "type": "volume_velocity",
+        "real": 1.0,
+        "imag": 0.0
+      },
+      {
+        "node": 9,
+        "type": "open"
+      },
+      {
+        "node": 8,
+        "type": "matched"
+      }
+    ],
+    "analysis": {
+      "kind": "coupled",
+      "modes": 12,
+      "method": "auto",
+      "fmin": 1.0,
+      "fmax": 500.0,
+      "points": 201,
+      "loss_factor": 0.02,
+      "rayleigh_alpha": 0.0,
+      "rayleigh_beta": 0.0,
+      "capped": true,
+      "wave_method": "fetm",
+      "wall_compliance": false,
+      "acoustic_loss_factor": 0.0,
+      "damping_scope": "elements"
+    }
+  }
+}

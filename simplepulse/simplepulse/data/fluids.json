@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "water_20",
+    "kind": "fluid",
+    "name": "水 / 纯水（20 °C）",
+    "category": "水与蒸汽",
+    "aliases": [
+      "water",
+      "冷却水",
+      "淡水"
+    ],
+    "properties": {
+      "density": 998.20715,
+      "speed_of_sound": 1482.346175
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Water",
+      "url": "https://coolprop.org/fluid_properties/fluids/Water.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "water_60",
+    "kind": "fluid",
+    "name": "热水（60 °C）",
+    "category": "水与蒸汽",
+    "aliases": [
+      "water",
+      "热水"
+    ],
+    "properties": {
+      "density": 983.195824,
+      "speed_of_sound": 1550.973453
+    },
+    "temperature_c": 60,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Water",
+      "url": "https://coolprop.org/fluid_properties/fluids/Water.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "water_90",
+    "kind": "fluid",
+    "name": "热水（90 °C）",
+    "category": "水与蒸汽",
+    "aliases": [
+      "water",
+      "热水"
+    ],
+    "properties": {
+      "density": 965.30959,
+      "speed_of_sound": 1550.451701
+    },
+    "temperature_c": 90,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Water",
+      "url": "https://coolprop.org/fluid_properties/fluids/Water.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "steam_150",
+    "kind": "fluid",
+    "name": "过热水蒸汽（150 °C / 0.1 MPa）",
+    "category": "水与蒸汽",
+    "aliases": [
+      "steam",
+      "蒸汽"
+    ],
+    "properties": {
+      "density": 0.516355,
+      "speed_of_sound": 504.729958
+    },
+    "temperature_c": 150,
+    "pressure_pa": 100000,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Water",
+      "url": "https://coolprop.org/fluid_properties/fluids/Water.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "steam_250",
+    "kind": "fluid",
+    "name": "过热水蒸汽（250 °C / 1 MPa）",
+    "category": "水与蒸汽",
+    "aliases": [
+      "steam",
+      "蒸汽"
+    ],
+    "properties": {
+      "density": 4.296515,
+      "speed_of_sound": 550.1478
+    },
+    "temperature_c": 250,
+    "pressure_pa": 1000000,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Water",
+      "url": "https://coolprop.org/fluid_properties/fluids/Water.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "air_20",
+    "kind": "fluid",
+    "name": "干空气（20 °C / 常压）",
+    "category": "工业气体",
+    "aliases": [
+      "air",
+      "空气"
+    ],
+    "properties": {
+      "density": 1.204575,
+      "speed_of_sound": 343.34389
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Air",
+      "url": "https://coolprop.org/fluid_properties/fluids/Air.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "air_7bar",
+    "kind": "fluid",
+    "name": "压缩干空气（20 °C / 0.7 MPa）",
+    "category": "工业气体",
+    "aliases": [
+      "air",
+      "压缩空气"
+    ],
+    "properties": {
+      "density": 8.339302,
+      "speed_of_sound": 343.980849
+    },
+    "temperature_c": 20,
+    "pressure_pa": 700000,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Air",
+      "url": "https://coolprop.org/fluid_properties/fluids/Air.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "nitrogen",
+    "kind": "fluid",
+    "name": "氮气 N₂",
+    "category": "工业气体",
+    "aliases": [
+      "N2",
+      "nitrogen"
+    ],
+    "properties": {
+      "density": 1.16483,
+      "speed_of_sound": 349.104423
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Nitrogen",
+      "url": "https://coolprop.org/fluid_properties/fluids/Nitrogen.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "oxygen",
+    "kind": "fluid",
+    "name": "氧气 O₂",
+    "category": "工业气体",
+    "aliases": [
+      "O2",
+      "oxygen"
+    ],
+    "properties": {
+      "density": 1.331184,
+      "speed_of_sound": 325.996284
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Oxygen",
+      "url": "https://coolprop.org/fluid_properties/fluids/Oxygen.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "hydrogen",
+    "kind": "fluid",
+    "name": "氢气 H₂",
+    "category": "工业气体",
+    "aliases": [
+      "H2",
+      "hydrogen"
+    ],
+    "properties": {
+      "density": 0.083752,
+      "speed_of_sound": 1304.669368
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Hydrogen",
+      "url": "https://coolprop.org/fluid_properties/fluids/Hydrogen.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "helium",
+    "kind": "fluid",
+    "name": "氦气 He",
+    "category": "工业气体",
+    "aliases": [
+      "He",
+      "helium"
+    ],
+    "properties": {
+      "density": 0.166311,
+      "speed_of_sound": 1007.890745
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Helium",
+      "url": "https://coolprop.org/fluid_properties/fluids/Helium.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "argon",
+    "kind": "fluid",
+    "name": "氩气 Ar",
+    "category": "工业气体",
+    "aliases": [
+      "Ar",
+      "argon"
+    ],
+    "properties": {
+      "density": 1.661821,
+      "speed_of_sound": 318.959059
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Argon",
+      "url": "https://coolprop.org/fluid_properties/fluids/Argon.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "co2_gas",
+    "kind": "fluid",
+    "name": "二氧化碳 CO₂（气体）",
+    "category": "工业气体",
+    "aliases": [
+      "CO2",
+      "carbon dioxide"
+    ],
+    "properties": {
+      "density": 1.839345,
+      "speed_of_sound": 266.555535
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · CarbonDioxide",
+      "url": "https://coolprop.org/fluid_properties/fluids/CarbonDioxide.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "methane",
+    "kind": "fluid",
+    "name": "甲烷 CH₄",
+    "category": "工业气体",
+    "aliases": [
+      "CH4",
+      "methane"
+    ],
+    "properties": {
+      "density": 0.66816,
+      "speed_of_sound": 445.010623
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Methane",
+      "url": "https://coolprop.org/fluid_properties/fluids/Methane.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "ethane",
+    "kind": "fluid",
+    "name": "乙烷 C₂H₆",
+    "category": "工业气体",
+    "aliases": [
+      "C2H6",
+      "ethane"
+    ],
+    "properties": {
+      "density": 1.260097,
+      "speed_of_sound": 308.970623
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Ethane",
+      "url": "https://coolprop.org/fluid_properties/fluids/Ethane.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "propane_gas",
+    "kind": "fluid",
+    "name": "丙烷（气体）",
+    "category": "工业气体",
+    "aliases": [
+      "C3H8",
+      "propane"
+    ],
+    "properties": {
+      "density": 1.864992,
+      "speed_of_sound": 246.587842
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Propane",
+      "url": "https://coolprop.org/fluid_properties/fluids/Propane.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "butane_gas",
+    "kind": "fluid",
+    "name": "正丁烷（气体）",
+    "category": "工业气体",
+    "aliases": [
+      "C4H10",
+      "butane"
+    ],
+    "properties": {
+      "density": 2.49575,
+      "speed_of_sound": 208.533736
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · n-Butane",
+      "url": "https://coolprop.org/fluid_properties/fluids/n-Butane.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "ammonia_gas",
+    "kind": "fluid",
+    "name": "氨气 NH₃",
+    "category": "工业气体",
+    "aliases": [
+      "NH3",
+      "ammonia"
+    ],
+    "properties": {
+      "density": 0.716059,
+      "speed_of_sound": 429.506446
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Ammonia",
+      "url": "https://coolprop.org/fluid_properties/fluids/Ammonia.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "carbon_monoxide",
+    "kind": "fluid",
+    "name": "一氧化碳 CO",
+    "category": "工业气体",
+    "aliases": [
+      "CO",
+      "carbon monoxide"
+    ],
+    "properties": {
+      "density": 1.164892,
+      "speed_of_sound": 349.070897
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · CarbonMonoxide",
+      "url": "https://coolprop.org/fluid_properties/fluids/CarbonMonoxide.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "natural_gas_example",
+    "kind": "fluid",
+    "name": "天然气（示例组分 / 常压）",
+    "category": "工业气体",
+    "aliases": [
+      "NG",
+      "natural gas",
+      "天然气"
+    ],
+    "properties": {
+      "density": 0.743518,
+      "speed_of_sound": 418.958165
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · HEOS::Methane[0.9]&Ethane[0.06]&Propane[0.02]&Nitrogen[0.01]&CarbonDioxide[0.01]",
+      "url": "https://coolprop.org/coolprop/HighLevelAPI.html#user-defined-mixtures",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。摩尔分数：CH4 90%、C2H6 6%、C3H8 2%、N2 1%、CO2 1%；实际天然气需按气质校核。"
+  },
+  {
+    "id": "ethanol",
+    "kind": "fluid",
+    "name": "无水乙醇",
+    "category": "有机液体",
+    "aliases": [
+      "酒精",
+      "ethanol"
+    ],
+    "properties": {
+      "density": 789.421481,
+      "speed_of_sound": 1158.501696
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Ethanol",
+      "url": "https://coolprop.org/fluid_properties/fluids/Ethanol.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "methanol",
+    "kind": "fluid",
+    "name": "甲醇",
+    "category": "有机液体",
+    "aliases": [
+      "methanol"
+    ],
+    "properties": {
+      "density": 791.01243,
+      "speed_of_sound": 1116.237278
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Methanol",
+      "url": "https://coolprop.org/fluid_properties/fluids/Methanol.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "acetone",
+    "kind": "fluid",
+    "name": "丙酮",
+    "category": "有机液体",
+    "aliases": [
+      "acetone"
+    ],
+    "properties": {
+      "density": 790.270057,
+      "speed_of_sound": 1187.257869
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Acetone",
+      "url": "https://coolprop.org/fluid_properties/fluids/Acetone.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "benzene",
+    "kind": "fluid",
+    "name": "苯",
+    "category": "有机液体",
+    "aliases": [
+      "benzene"
+    ],
+    "properties": {
+      "density": 878.835935,
+      "speed_of_sound": 1326.208508
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Benzene",
+      "url": "https://coolprop.org/fluid_properties/fluids/Benzene.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "toluene",
+    "kind": "fluid",
+    "name": "甲苯",
+    "category": "有机液体",
+    "aliases": [
+      "toluene"
+    ],
+    "properties": {
+      "density": 866.891579,
+      "speed_of_sound": 1324.300944
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Toluene",
+      "url": "https://coolprop.org/fluid_properties/fluids/Toluene.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "hexane",
+    "kind": "fluid",
+    "name": "正己烷",
+    "category": "有机液体",
+    "aliases": [
+      "hexane"
+    ],
+    "properties": {
+      "density": 659.384425,
+      "speed_of_sound": 1100.746838
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · n-Hexane",
+      "url": "https://coolprop.org/fluid_properties/fluids/n-Hexane.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "heptane",
+    "kind": "fluid",
+    "name": "正庚烷",
+    "category": "有机液体",
+    "aliases": [
+      "heptane"
+    ],
+    "properties": {
+      "density": 683.81534,
+      "speed_of_sound": 1149.392515
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · n-Heptane",
+      "url": "https://coolprop.org/fluid_properties/fluids/n-Heptane.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "octane",
+    "kind": "fluid",
+    "name": "正辛烷",
+    "category": "有机液体",
+    "aliases": [
+      "octane"
+    ],
+    "properties": {
+      "density": 702.612777,
+      "speed_of_sound": 1192.995472
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · n-Octane",
+      "url": "https://coolprop.org/fluid_properties/fluids/n-Octane.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "r134a_liquid",
+    "kind": "fluid",
+    "name": "R134a（液态 / 1 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R134a",
+      "HFC134a"
+    ],
+    "properties": {
+      "density": 1227.680055,
+      "speed_of_sound": 534.212941
+    },
+    "temperature_c": 20,
+    "pressure_pa": 1000000,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · R134a",
+      "url": "https://coolprop.org/fluid_properties/fluids/R134a.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "r134a_gas",
+    "kind": "fluid",
+    "name": "R134a（气态 / 0.3 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R134a",
+      "HFC134a"
+    ],
+    "properties": {
+      "density": 13.467283,
+      "speed_of_sound": 154.317163
+    },
+    "temperature_c": 20,
+    "pressure_pa": 300000,
+    "phase": "气体",
+    "source": {
+      "title": "CoolProp 7.2.0 · R134a",
+      "url": "https://coolprop.org/fluid_properties/fluids/R134a.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "r32_liquid",
+    "kind": "fluid",
+    "name": "R32（液态 / 2 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R32",
+      "二氟甲烷"
+    ],
+    "properties": {
+      "density": 984.392321,
+      "speed_of_sound": 590.444227
+    },
+    "temperature_c": 20,
+    "pressure_pa": 2000000,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · R32",
+      "url": "https://coolprop.org/fluid_properties/fluids/R32.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "r22_liquid",
+    "kind": "fluid",
+    "name": "R22（液态 / 1.5 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R22"
+    ],
+    "properties": {
+      "density": 1213.188605,
+      "speed_of_sound": 571.226626
+    },
+    "temperature_c": 20,
+    "pressure_pa": 1500000,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · R22",
+      "url": "https://coolprop.org/fluid_properties/fluids/R22.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "r410a_liquid",
+    "kind": "fluid",
+    "name": "R410A（液态 / 2 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R410A"
+    ],
+    "properties": {
+      "density": 1087.95647,
+      "speed_of_sound": 465.890991
+    },
+    "temperature_c": 20,
+    "pressure_pa": 2000000,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · R410A",
+      "url": "https://coolprop.org/fluid_properties/fluids/R410A.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。使用 CoolProp 的 R410A 拟纯工质模型。"
+  },
+  {
+    "id": "r1234yf_liquid",
+    "kind": "fluid",
+    "name": "R1234yf（液态 / 1 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R1234yf"
+    ],
+    "properties": {
+      "density": 1112.59099,
+      "speed_of_sound": 478.092922
+    },
+    "temperature_c": 20,
+    "pressure_pa": 1000000,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · R1234yf",
+      "url": "https://coolprop.org/fluid_properties/fluids/R1234yf.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "ammonia_liquid",
+    "kind": "fluid",
+    "name": "液氨 R717（1.5 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R717",
+      "NH3",
+      "液氨"
+    ],
+    "properties": {
+      "density": 610.964054,
+      "speed_of_sound": 1378.128346
+    },
+    "temperature_c": 20,
+    "pressure_pa": 1500000,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Ammonia",
+      "url": "https://coolprop.org/fluid_properties/fluids/Ammonia.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "propane_liquid",
+    "kind": "fluid",
+    "name": "液态丙烷 R290（1.5 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R290",
+      "propane"
+    ],
+    "properties": {
+      "density": 501.916363,
+      "speed_of_sound": 764.881024
+    },
+    "temperature_c": 20,
+    "pressure_pa": 1500000,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · Propane",
+      "url": "https://coolprop.org/fluid_properties/fluids/Propane.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "co2_liquid",
+    "kind": "fluid",
+    "name": "液态二氧化碳 R744（6 MPa）",
+    "category": "制冷剂与液化气",
+    "aliases": [
+      "R744",
+      "CO2"
+    ],
+    "properties": {
+      "density": 782.648269,
+      "speed_of_sound": 353.112373
+    },
+    "temperature_c": 20,
+    "pressure_pa": 6000000,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · CarbonDioxide",
+      "url": "https://coolprop.org/fluid_properties/fluids/CarbonDioxide.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。"
+  },
+  {
+    "id": "meg30",
+    "kind": "fluid",
+    "name": "乙二醇水溶液（质量分数 30%）",
+    "category": "载冷剂与传热介质",
+    "aliases": [
+      "MEG",
+      "ethylene glycol",
+      "防冻液"
+    ],
+    "properties": {
+      "density": 1038.045507,
+      "speed_of_sound": null
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · INCOMP::MEG-30%",
+      "url": "https://coolprop.org/fluid_properties/Incompressibles.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。不可压物性后端不提供声速；用于声学时须补充声速，不能使用无限声速。"
+  },
+  {
+    "id": "meg50",
+    "kind": "fluid",
+    "name": "乙二醇水溶液（质量分数 50%）",
+    "category": "载冷剂与传热介质",
+    "aliases": [
+      "MEG",
+      "ethylene glycol",
+      "防冻液"
+    ],
+    "properties": {
+      "density": 1064.928663,
+      "speed_of_sound": null
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · INCOMP::MEG-50%",
+      "url": "https://coolprop.org/fluid_properties/Incompressibles.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。不可压物性后端不提供声速；用于声学时须补充声速，不能使用无限声速。"
+  },
+  {
+    "id": "mpg30",
+    "kind": "fluid",
+    "name": "丙二醇水溶液（质量分数 30%）",
+    "category": "载冷剂与传热介质",
+    "aliases": [
+      "MPG",
+      "propylene glycol"
+    ],
+    "properties": {
+      "density": 1023.784966,
+      "speed_of_sound": null
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · INCOMP::MPG-30%",
+      "url": "https://coolprop.org/fluid_properties/Incompressibles.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。不可压物性后端不提供声速；用于声学时须补充声速，不能使用无限声速。"
+  },
+  {
+    "id": "mpg50",
+    "kind": "fluid",
+    "name": "丙二醇水溶液（质量分数 50%）",
+    "category": "载冷剂与传热介质",
+    "aliases": [
+      "MPG",
+      "propylene glycol"
+    ],
+    "properties": {
+      "density": 1039.060551,
+      "speed_of_sound": null
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · INCOMP::MPG-50%",
+      "url": "https://coolprop.org/fluid_properties/Incompressibles.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。不可压物性后端不提供声速；用于声学时须补充声速，不能使用无限声速。"
+  },
+  {
+    "id": "nacl10",
+    "kind": "fluid",
+    "name": "氯化钠盐水（质量分数 10%）",
+    "category": "载冷剂与传热介质",
+    "aliases": [
+      "NaCl",
+      "brine",
+      "盐水"
+    ],
+    "properties": {
+      "density": 1070.58301,
+      "speed_of_sound": null
+    },
+    "temperature_c": 20,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · INCOMP::MNA-10%",
+      "url": "https://coolprop.org/fluid_properties/Incompressibles.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。不可压物性后端不提供声速；用于声学时须补充声速，不能使用无限声速。"
+  },
+  {
+    "id": "dowtherm_q",
+    "kind": "fluid",
+    "name": "Dowtherm Q 导热油（100 °C）",
+    "category": "载冷剂与传热介质",
+    "aliases": [
+      "导热油",
+      "heat transfer oil"
+    ],
+    "properties": {
+      "density": 904.67393,
+      "speed_of_sound": null
+    },
+    "temperature_c": 100,
+    "pressure_pa": 101325,
+    "phase": "液体",
+    "source": {
+      "title": "CoolProp 7.2.0 · INCOMP::DowQ",
+      "url": "https://coolprop.org/fluid_properties/Incompressibles.html",
+      "basis": "PropsSI(Dmass/A, T, P); generated 2026-09-13"
+    },
+    "notes": "固定参考工况，不会按工程温压自动换算。不可压物性后端不提供声速；用于声学时须补充声速，不能使用无限声速。"
+  },
+  {
+    "id": "hydraulic_oil_46",
+    "kind": "fluid",
+    "name": "液压油 ISO VG 46（Tellus S2 MX 示例）",
+    "category": "载冷剂与传热介质",
+    "aliases": [
+      "液压油",
+      "矿物油",
+      "hydraulic oil",
+      "ISO VG46"
+    ],
+    "properties": {
+      "density": 856.0,
+      "speed_of_sound": null
+    },
+    "temperature_c": 15.0,
+    "pressure_pa": 101325.0,
+    "phase": "液体",
+    "source": {
+      "title": "Shell Tellus S2 MX 46 · SDS 2023-08-22",
+      "url": "https://www.epc.shell.com/DocumentManagement/BlobDocumentDownload?DocId=104899782",
+      "basis": "Density at 15 °C, ISO 12185; reference pressure assumed atmospheric"
+    },
+    "notes": "指定产品示例，不代表全部 ISO VG 46 油品；未收录声速，声学计算须按油品和含气量补填。"
+  }
+]

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simplepulse"
+version = "0.6.0"
+description = "PipePulse: pipe structural, acoustic and coupled simulation studio"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+license = "GPL-3.0-or-later"
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.8", "vtk>=9.3"]
+test = ["pytest>=8"]
+
+[project.scripts]
+simplepulse = "simplepulse.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["simplepulse*"]
+
+[tool.setuptools.package-data]
+simplepulse = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
