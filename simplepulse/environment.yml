@@ -1,0 +1,48 @@
+# 管脉 PipePulse · Conda 环境定义
+#
+# 创建环境：
+#     conda env create -f environment.yml
+#     conda activate pipepulse
+#     python -m pip install -e . --no-deps
+#
+# 更新已有环境（改过本文件后）：
+#     conda env update -f environment.yml --prune
+#
+# 只需要命令行计算、不需要三维界面时，注释掉 pip 段的 PySide6 与 vtk 两行。
+#
+# 版本下界与 pyproject.toml 的 [project] dependencies 保持一致；
+# 上界仅用于隔离已知的破坏性大版本，不是兼容性上限。
+# 本文件记录的组合已在 Windows 11 / Python 3.13.9 上实测通过
+# （numpy 2.1.2、scipy 1.15.3、matplotlib 3.10.7、PySide6 6.9.2、vtk 9.4.2）。
+
+name: pipepulse
+
+channels:
+  - conda-forge
+
+dependencies:
+  # ---- 解释器 ----
+  # pyproject.toml 要求 >=3.10；此处固定 3.13 以匹配已验证的组合。
+  - python=3.13
+
+  # ---- 计算内核（结构、声学、耦合求解必需）----
+  - numpy>=1.24,<3
+  - scipy>=1.10,<2
+  - matplotlib>=3.7,<4
+
+  # ---- 测试（可选）----
+  - pytest>=8
+
+  # ---- pip 安装的部分 ----
+  # PySide6 与 VTK 走 pip 官方 wheel：conda-forge 上这两者的构建
+  # 与 Qt 插件路径在 Windows 上偶有冲突，pip wheel 更稳定。
+  - pip
+  - pip:
+      - PySide6>=6.8,<7      # 桌面工作室界面
+      - vtk>=9.3,<10         # 三维视窗与拾取
+
+# 说明：
+#   * 计算内核只依赖 numpy / scipy / matplotlib，无 GUI 亦可运行命令行与 API。
+#   * 不依赖 Gmsh、PyVista、CoolProp 或 REFPROP——材料库与截面库为内置 JSON 快照。
+#   * 安装本包本身用 `python -m pip install -e . --no-deps`：
+#     依赖已由 conda 解析，加 --no-deps 可避免 pip 重复拉取并覆盖 conda 版本。
