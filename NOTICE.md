@@ -30,7 +30,7 @@ not OpenPulse's FETM. Mean flow, distributed thermoviscous loss, radiation
 models and acoustic-structural coupling are outside this implementation.
 Acoustic reference documentation: https://open-pulse.readthedocs.io/en/latest/api/processing.html
 
-The user's local `temp1 (solid test)` reference informed the centerline routing,
+The user's local `experimental/solid_test` reference informed the centerline routing,
 cross-section sweep, model tree/property panel organization and 3D selection:
 
 - `core/geometry/pipe_builder.py`

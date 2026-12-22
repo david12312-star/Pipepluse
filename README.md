@@ -10,7 +10,7 @@
 
 参考本地 OpenPulse 的架构、三维 Timoshenko 管单元及一维声学压力单元，独立实现的轻量版结构与声学求解器。包含 Python API、命令行、中文桌面界面、JSON 建模、结构/声学模态、声学谐响应扫频、结果导出和验证测试。
 
-计算内核依赖 NumPy、SciPy、Matplotlib；新版桌面工作室采用 PySide6 + VTK。参考 `temp1 (solid test)` 的中心线扫掠与三维拾取思路，以及 OpenPulse 的组件、六自由度约束和集中参数体系。无需导入这两个参考工程，也不依赖 Gmsh、PyVista 或 REFPROP。
+计算内核依赖 NumPy、SciPy、Matplotlib；新版桌面工作室采用 PySide6 + VTK。参考 `experimental/solid_test` 的中心线扫掠与三维拾取思路，以及 OpenPulse 的组件、六自由度约束和集中参数体系。无需导入这两个参考工程，也不依赖 Gmsh、PyVista 或 REFPROP。
 
 **v0.2 新增**：七类参数化组件、实时预览、节点与弹簧约束、厂家转动惯量输入、振幅滑块、网格密度控制、撤销/重做。[操作说明](docs/studio.md)包含完整步骤和参数含义。
 
@@ -129,7 +129,7 @@ python -m pip install -e ".[gui]"
 | `simplepulse/io.py`、`plotting.py` | 项目文件与后处理模块 | 简化 JSON/CSV/NPZ 输入输出、振型展示 |
 | `simplepulse/cli.py`、`gui.py` | 用户界面模块 | 调用同一个计算内核 |
 | `simplepulse/project.py`、`geometry.py` | 几何结构及预处理模块 | 组件图、精确圆弧、端点连接、三通共享节点、网格细分 |
-| `simplepulse/studio/` | `temp1` 三维视窗/属性面板及 OpenPulse 约束输入 | Qt 界面、VTK 截面扫掠、实时预览、地基弹簧符号、振型动画 |
+| `simplepulse/studio/` | `experimental/solid_test` 三维视窗/属性面板及 OpenPulse 约束输入 | Qt 界面、VTK 截面扫掠、实时预览、地基弹簧符号、振型动画 |
 
 核对的本地 OpenPulse 提交：`737e2502a15e87f2cabd7ae50f62df718d1229a7`。
 
